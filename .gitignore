@@ -1,0 +1,14 @@
+# Bỏ qua thư mục tạm của Visual Studio
+.vs/
+.vscode/
+
+# Bỏ qua thư mục build (kết quả biên dịch)
+bin/
+obj/
+
+# Bỏ qua các gói thư viện (packages)
+packages/
+
+# Bỏ qua file cấu hình user cụ thể
+*.user
+*.suo
